@@ -1,6 +1,6 @@
 ## Versions
 
-Other server mod are not guaranteed to work with PlayerDoll, but you can still give a try.
+Other server mod are not guaranteed to work with PlayerDoll, but you can give a try.
 
 **Server Version are restricted**.
 
