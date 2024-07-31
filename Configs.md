@@ -104,7 +104,7 @@ auto-join-delay: 1
 
 ***
 
-# Flag Config
+## Flag Config
 
 ```MiniYAML
 
@@ -159,7 +159,7 @@ Personal-Flag:
 
 ***
 
-# Perm Config
+## Perm Config
 
 ```MiniYAML
 # Add permissions from this file to your permission group
