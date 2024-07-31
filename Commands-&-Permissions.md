@@ -6,6 +6,8 @@ Setting the **permission node** would allow player to perform the command, but s
 
 Player with permission and being **Gset / Pset**, says Admin Flag (all access), can perform specific command to the Doll.
 
+***
+
 ## Permissions
 
 Permissions can be assigned by Permission Plugins.<br>
@@ -236,6 +238,8 @@ Permissions below must assign manually by Permission Plugins
   </tr>
 </table>
 
+
+***
 
 ## Command
 
