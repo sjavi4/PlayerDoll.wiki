@@ -1,9 +1,3 @@
-## Permissions
-
-Permissions can be assigned by Permission Plugins.<br>
-Otherwise, most actions are OP only.
-
-### Note
 There are 2 sets of system, **Command permission**, and **Doll Access**.
 
 Setting the **permission node** would allow player to perform the command, but still being restricted by **Doll Access**.
@@ -12,8 +6,12 @@ Setting the **permission node** would allow player to perform the command, but s
 
 Player with permission and being **Gset / Pset**, says Admin Flag (all access), can perform specific command to the Doll.
 
-### Other Permission
-- Some misc permissions
+## Permissions
+
+Permissions can be assigned by Permission Plugins.<br>
+Otherwise, most actions are OP only.
+
+### Misc Permissions
 <table>
   <tr>
     <th>Permission</th>
@@ -23,115 +21,41 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   <tr>
     <td>playerdoll.doll</td>
     <td>Ability to use /doll subCommands</td>
-    <td>true (everyone)</td>
+    <td>Everyone</td>
   </tr>
   <tr>
     <td>playerdoll.dollmanage</td>
     <td>Ability to use /dollmanage subCommands (bypass most checkings)</td>
-    <td>op</td>
+    <td>OP</td>
   </tr>
 </table>
 
-### Grouped Permission
-- The followings are some presets
+### Wildcards
+
+Permissions below must assign manually by Permission Plugins
+
 <table>
   <tr>
-    <th>Group</th>
+    <th>Permission</th>
     <th>Description</th>
-    <th>Children</th>
   </tr>
   <tr>
-    <td>playerdoll.group.basic</td>
-    <td>Very Basic permissions</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.create</li>
-        <li>playerdoll.command.despawn</li>
-        <li>playerdoll.command.spawn</li>
-        <li>playerdoll.command.remove</li>
-        <li>playerdoll.command.menu</li>
-        <li>playerdoll.command.set</li>
-        <li>playerdoll.command.gset</li>
-        <li>playerdoll.command.pset</li>
-      </ul>
-    </td>
+    <td>playerdoll.command.*</td>
+    <td>Wildcard for command</td>
   </tr>
   <tr>
-    <td>playerdoll.group.container</td>
-    <td>Doll container related permissions</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.echest</li>
-        <li>playerdoll.command.exp</li>
-        <li>playerdoll.command.drop</li>
-        <li>playerdoll.command.inv</li>
-        <li>playerdoll.command.menu</li>
-        <li>playerdoll.command.slot</li>
-        <li>playerdoll.command.swap</li>
-      </ul>
-    </td>
+    <td>playerdoll.globalflag.*</td>
+    <td>Wildcard for global flag</td>
   </tr>
   <tr>
-    <td>playerdoll.group.movement</td>
-    <td>A set of permission about movement</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.sprint</li>
-        <li>playerdoll.command.stop</li>
-        <li>playerdoll.command.move</li>
-        <li>playerdoll.command.jump</li>
-        <li>playerdoll.command.tp</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>playerdoll.group.action</td>
-    <td>A set of permission for Action commands</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.attack</li>
-        <li>playerdoll.command.dismount</li>
-        <li>playerdoll.command.drop</li>
-        <li>playerdoll.command.jump</li>
-        <li>playerdoll.command.look</li>
-        <li>playerdoll.command.lookat</li>
-        <li>playerdoll.command.mount</li>
-        <li>playerdoll.command.move</li>
-        <li>playerdoll.command.slot</li>
-        <li>playerdoll.command.sneak</li>
-        <li>playerdoll.command.sprint</li>
-        <li>playerdoll.command.stop</li>
-        <li>playerdoll.command.strafe</li>
-        <li>playerdoll.command.swap</li>
-        <li>playerdoll.command.turn</li>
-        <li>playerdoll.command.use</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>playerdoll.group.datacontrol</td>
-    <td>A set of permission for modifying Doll data</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.set</li>
-        <li>playerdoll.command.pset</li>
-        <li>playerdoll.command.gset</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>playerdoll.group.manage</td>
-    <td>A set of permission for managing Doll</td>
-    <td>
-      <ul>
-        <li>playerdoll.command.give</li>
-      </ul>
-    </td>
+    <td>playerdoll.personalflag.*</td>
+    <td>Wildcard for personal flag</td>
   </tr>
 </table>
 
 ### GUI (Doll Setting) Permission
-- These permissions will affect what Doll Setting can be modify by a player.
+
+Permissions below must assign manually by Permission Plugins
 
 <table>
   <tr>
@@ -148,7 +72,7 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   </tr>
   <tr>
     <td>playerdoll.globalflag.hostility</td>
-    <td>Set Doll to be targeted by mobs</td>
+    <td>Whether Doll can be targeted by mobs</td>
   </tr>
   <tr>
     <td>playerdoll.globalflag.hide_from_list</td>
@@ -168,7 +92,7 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   </tr>
   <tr>
     <td>playerdoll.globalflag.phantom</td>
-    <td>Set Phantom Spawn when Long Awake</td>
+    <td>Set Phantom Spawn when Long Awaken</td>
   </tr>
   <tr>
     <td>playerdoll.globalflag.pickable</td>
@@ -176,15 +100,15 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   </tr>
   <tr>
     <td>playerdoll.globalflag.pushable</td>
-    <td>Set Doll to be Pushable</td>
+    <td>Whether Doll can be pushed by entities</td>
   </tr>
   <tr>
     <td>playerdoll.globalflag.real_player_tick_update</td>
-    <td>Set Doll to tick update at Real Player timing</td>
+    <td>Set Doll to tick update like real players</td>
   </tr>
   <tr>
     <td>playerdoll.globalflag.real_player_tick_action</td>
-    <td>Set Doll to tick action at Real Player timing</td>
+    <td>Set Doll to tick action like real players</td>
   </tr>
   <tr>
     <td> </td>
@@ -192,7 +116,7 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   </tr>
   <tr>
     <td>playerdoll.personalflag.admin</td>
-    <td>Grant All Access for Player</td>
+    <td>Grant most access for Player</td>
   </tr>
   <tr>
     <td>playerdoll.personalflag.attack</td>
@@ -224,7 +148,7 @@ Player with permission and being **Gset / Pset**, says Admin Flag (all access), 
   </tr>
   <tr>
     <td>playerdoll.personalflag.hidden</td>
-    <td>Being vanished to Player</td>
+    <td>Become vanished</td>
   </tr>
   <tr>
     <td>playerdoll.personalflag.inv</td>
@@ -320,7 +244,6 @@ _Should provide a better command inputting experience_.
 
 ### Note
 Certain commands are not usable in Spawn-Protection Area
-
 
 <table>
   <tr>
@@ -432,7 +355,7 @@ Certain commands are not usable in Spawn-Protection Area
     <td></td>
   </tr>
   <tr>
-    <td>pset doll player</td>
+    <td>pset</td>
     <td>playerdoll.command.pset</td>
     <td>Set Doll settings for Specific player</td>
     <td>This will override gset</td>
