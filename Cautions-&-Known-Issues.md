@@ -23,7 +23,7 @@ Welcome to report any issues (performance, bugs, suggestions, feedback, compatib
 ## Known Issue
 The issues stated here are not likely to be fixed due to complicated behaviour
 
-<h6>It is welcome to contribute for this plugin</h6>
+It is welcomed to contribute PlayerDoll
 
 - Doll cannot update certain vehicles while mounting
 - Doll cannot be push by piston with Slime block correctly
