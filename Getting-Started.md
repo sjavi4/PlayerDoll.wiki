@@ -1,1 +1,58 @@
-Versions
+## Versions
+
+Other server mod are not guaranteed to work with PlayerDoll, but you can still give a try.
+
+**Server Version are restricted**.
+
+<table>
+  <tr>
+    <th>version</th>
+    <th>Spigot</th>
+    <th>Paper/Purpur/...</th>
+    <th>Folia</th>
+  </tr>
+  <tr>
+    <td>1.20.2</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✓</td>
+  </tr>
+  <tr>
+    <td>1.20.3-1.20.4</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✓</td>
+  </tr>
+  <tr>
+    <td>1.20.5-1.20.6</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>✓</td>
+  </tr>
+  <tr>
+    <td>1.21</td>
+    <td>✓</td>
+    <td>✓</td>
+    <td>Not Release</td>
+  </tr>
+</table>
+
+
+## Currently supported Languages
+<table>
+  <tr>
+    <th>Language</th>
+    <th>Author</th>
+    <th>Location</th>
+  </tr>
+  <tr>
+    <td>default (English)</td>
+    <td></td>
+    <td>built-in</td>
+  </tr>
+  <tr>
+    <td>Tranditional Chinese</td>
+    <td>anonymous</td>
+    <td><a href="https://github.com/sjavi4/PlayerDoll/blob/main/customlanguages/zh.yml">zh.yml</a></td>
+  </tr>
+</table>
