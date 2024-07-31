@@ -39,6 +39,9 @@ Other server mod are not guaranteed to work with PlayerDoll, but you can still g
 
 
 ## Supported Languages
+
+It is welcome to contribute a new language translation
+
 <table>
   <tr>
     <th>Language</th>
