@@ -246,6 +246,58 @@ Permissions below must assign manually by Permission Plugins
 Commands from PlayerDoll are registered by Brigadier, which is used by vanilla commands.<br>
 _Should provide a better command inputting experience_.
 
+### Hover Text
+
+Helpful hover text display is provided in tab-suggestions when selecting `Doll target`
+
+Some hover texts
+
+spawn, give, remove -> owner name
+tp, despawn -> current coords
+look, turn -> current facing
+slot -> current handheld slot
+exp -> current level
+mount, dismount -> is riding
+sneak, unsneak -> is sneaking
+sprint, unsprint -> is sprinting
+set, gset -> enabled flags
+pset -> players being pset before
+actions -> items on both hands
+
+<table>
+  <tr>
+    <th>Hover text</th>
+    <th>Sub-commands</th>
+  </tr>
+  <tr>
+    <td>Name of Doll owner</td>
+    <td>spawn / give / remove</td>
+  </tr>
+  <tr>
+    <td>Doll coordinates</td>
+    <td>tp / despawn</td>
+  </tr>
+  <tr>
+    <td>Doll facing</td>
+    <td>look / turn</td>
+  </tr>
+  <tr>
+    <td>Doll handheld slot</td>
+    <td>slot</td>
+  </tr>
+  <tr>
+    <td>Doll handheld slot</td>
+    <td>slot</td>
+  </tr>
+  <tr>
+    <td>Doll handheld slot</td>
+    <td>slot</td>
+  </tr>
+  <tr>
+    <td>Doll handheld slot</td>
+    <td>slot</td>
+  </tr>
+</table>
 ### Note
 Certain commands are not usable in Spawn-Protection Area
 
