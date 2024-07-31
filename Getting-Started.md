@@ -38,7 +38,7 @@ Other server mod are not guaranteed to work with PlayerDoll, but you can still g
 </table>
 
 
-## Currently supported Languages
+## Supported Languages
 <table>
   <tr>
     <th>Language</th>
