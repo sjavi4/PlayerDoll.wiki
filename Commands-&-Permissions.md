@@ -250,20 +250,6 @@ _Should provide a better command inputting experience_.
 
 Helpful hover text display is provided in tab-suggestions when selecting `Doll target`
 
-Some hover texts
-
-spawn, give, remove -> owner name
-tp, despawn -> current coords
-look, turn -> current facing
-slot -> current handheld slot
-exp -> current level
-mount, dismount -> is riding
-sneak, unsneak -> is sneaking
-sprint, unsprint -> is sprinting
-set, gset -> enabled flags
-pset -> players being pset before
-actions -> items on both hands
-
 <table>
   <tr>
     <th>Hover text</th>
@@ -286,18 +272,38 @@ actions -> items on both hands
     <td>slot</td>
   </tr>
   <tr>
-    <td>Doll handheld slot</td>
-    <td>slot</td>
+    <td>Doll level</td>
+    <td>exp</td>
   </tr>
   <tr>
-    <td>Doll handheld slot</td>
-    <td>slot</td>
+    <td>Is riding</td>
+    <td>mount / dismount</td>
   </tr>
   <tr>
-    <td>Doll handheld slot</td>
-    <td>slot</td>
+    <td>Is sneaking</td>
+    <td>sneak / unsneak</td>
+  </tr>
+  <tr>
+    <td>Is sprinting</td>
+    <td>sprint / unsprint</td>
+  </tr>
+  <tr>
+    <td>Enabled flags</td>
+    <td>set / gset</td>
+  </tr>
+  <tr>
+    <td>players being pset</td>
+    <td>pset</td>
+  </tr>
+  <tr>
+    <td>Item on hands</td>
+    <td>action commands</td>
   </tr>
 </table>
+
+***
+
+
 ### Note
 Certain commands are not usable in Spawn-Protection Area
 
