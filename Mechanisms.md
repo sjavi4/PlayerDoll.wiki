@@ -36,6 +36,8 @@ Shift Click slots -> Move hotbar/backpack slot to merge or put to the last empty
 Number keys -> Move / Swap target slot to the corresponding number key slot in hotbar
 ```
 
+***
+
 ## Convert Player
 
 Convert Player is a feature can be set from config `convert-player`.
