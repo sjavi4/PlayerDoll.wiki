@@ -8,6 +8,7 @@
 - Doll will not drop loot when Despawn by command
 - Doll being Removed by command will execute the die process(obey gamerule `keepinventory`)
 - Doll data & player data will be deleted when Remove
+- Doll connect to server by Emulating a client.
 
 ## Convert Player
 
