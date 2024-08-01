@@ -8,8 +8,17 @@ For server owner who is running in Folia types.
 
 ***
 
+### BungeeCord connection
 
-For BungeeCord connections, check [here](https://modrinth.com/plugin/playerdoll/version/lbTw2Mzy)
+If you are running server 1.20.4- with BungeeCord, shortcut commands are not usable. (You can perform command directly in chat)
+
+Doll will connect to the local address automatically when BungeeCord mode is off.
+
+When BungeeCord mode is on, Doll auto join feature requires at least 1 player in server.
+
+When the first player joined, doll will start joining 1 by 1 after 5 seconds.
+
+***
 
 For Velocity connections. Doll can join directly without any setup
 
