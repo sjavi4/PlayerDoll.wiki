@@ -30,10 +30,10 @@ Other server mod are not guaranteed to work with PlayerDoll, but you can give a 
     <td>✓</td>
   </tr>
   <tr>
-    <td>1.21</td>
+    <td>1.21-1.21.1</td>
     <td>✓</td>
     <td>✓</td>
-    <td>Not Release</td>
+    <td>✓ (dev)</td>
   </tr>
 </table>
 
