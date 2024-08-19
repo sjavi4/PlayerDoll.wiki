@@ -7,13 +7,14 @@ Setting the **permission node** would allow player to perform the command, but s
 Player with permission and being **Gset / Pset**, says Admin Flag (all access), can perform specific command to the Doll.
 
 ***
-
 ## Permissions
 
 Permissions can be assigned by Permission Plugins.<br>
 Otherwise, most actions are OP only.
 
 ### Misc Permissions
+<details>
+  <summary>Expand</summary>
 <table>
   <tr>
     <th>Permission</th>
@@ -31,11 +32,13 @@ Otherwise, most actions are OP only.
     <td>OP</td>
   </tr>
 </table>
+</details>
 
 ### Wildcards
 
 Permissions below must assign manually by Permission Plugins
-
+<details>
+  <summary>Expand</summary>
 <table>
   <tr>
     <th>Permission</th>
@@ -54,11 +57,13 @@ Permissions below must assign manually by Permission Plugins
     <td>Wildcard for personal flag</td>
   </tr>
 </table>
+</details>
 
 ### GUI (Doll Setting) Permission
 
 Permissions below must assign manually by Permission Plugins
-
+<details>
+  <summary>Expand</summary>
 <table>
   <tr>
     <th>Permission</th>
@@ -237,7 +242,7 @@ Permissions below must assign manually by Permission Plugins
     <td>Grant command access for Player</td>
   </tr>
 </table>
-
+</details>
 
 ***
 
@@ -249,7 +254,8 @@ _Should provide a better command inputting experience_.
 ### Hover Text
 
 Helpful hover text display is provided in tab-suggestions when selecting `Doll target`
-
+<details>
+  <summary>Expand</summary>
 <table>
   <tr>
     <th>Hover text</th>
@@ -300,13 +306,14 @@ Helpful hover text display is provided in tab-suggestions when selecting `Doll t
     <td>action commands</td>
   </tr>
 </table>
+</details>
 
 ***
 
 
-### Note
-Certain commands are not usable in Spawn-Protection Area
-
+##### Note: Certain commands are not usable in Spawn-Protection Area
+<details>
+  <summary>Expand</summary>
 <table>
   <tr>
     <th>Command</th>
@@ -501,3 +508,4 @@ Certain commands are not usable in Spawn-Protection Area
     <td></td>
   </tr>
 </table>
+</details>
