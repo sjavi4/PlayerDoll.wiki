@@ -22,7 +22,7 @@ When the first player joined, doll will start joining 1 by 1 after 5 seconds.
 
 For Velocity connections. Doll can join directly without any setup
 
-For Proxy-Protocol connections, is not supported, and not being able to support in short time (no proxy protocol setup)
+For Proxy-Protocol connections, after switching to Netty connection, might works (not tested)
 
 Welcome to report any issues (performance, bugs, suggestions, feedback, compatibility tests)
 
