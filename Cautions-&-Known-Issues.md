@@ -34,6 +34,5 @@ The issues stated here are not likely to be fixed due to complicated behaviour
 
 If you wish to help PlayerDoll to become better, it is welcome to contribute this project.
 
-- Doll cannot update certain vehicles while mounting
 - Doll cannot be push by piston with Slime block correctly
 - Doll causes Crash in Folia servers when Map is tracking Regions containing Doll (Temporary solution is provided above)
