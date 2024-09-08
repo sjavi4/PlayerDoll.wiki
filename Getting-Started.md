@@ -1,6 +1,14 @@
 ## Versions
 
-Other server mod are not guaranteed to work with PlayerDoll, but you can give a try.
+Other server mod are not 100% compatible with PlayerDoll, still, you can give a try.
+
+This plugin may perform differently in every environment.
+
+Please try the plugin in a test server before actual usage.<br>
+If no specific error was found, you can test the plugin again in your production server for safety<br>
+
+
+
 
 **Server Version are restricted**.
 
