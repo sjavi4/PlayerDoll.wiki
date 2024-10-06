@@ -29,6 +29,7 @@ update-replace-config: false
 doll-identifier: '-'
 
 # Any Doll name that shouldn't be used
+# Lowercase
 preserved-doll-name:
     - ''
 
