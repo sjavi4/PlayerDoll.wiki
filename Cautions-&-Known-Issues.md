@@ -10,6 +10,8 @@ For server owner who is running in Folia types.
 
 ### BungeeCord connection
 
+#### This has been unsupported since v2.0
+
 If you are running server 1.20.4- with BungeeCord, shortcut / GUI commands are not usable. (You can perform command directly in chat)
 
 Doll will connect to the local address automatically when BungeeCord mode is off.
