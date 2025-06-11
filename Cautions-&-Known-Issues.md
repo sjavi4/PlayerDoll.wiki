@@ -1,33 +1,39 @@
-## Caution
+## Caution for Folia Servers
 
-For server owner who is running in Folia types.
 - Please **Avoid** Doll entering regions containing **Handheld** / **Hanging Maps** of specific Region. Server will very likely to crash due the map is tracking the Doll.
 
-**Temoprary Solution**: Goto `paper-world-defaults.yml` and change the value of `item-frame-cursor-update-interval` to 0
+**Temoprary Solution**: Edit`paper-world-defaults.yml` and change the value of `item-frame-cursor-update-interval` to 0
 
 
 ***
+### Proxy Connections
 
-### BungeeCord connection
+<details>
+  <summary><b>BungeeCord connection (unsupported since v2.0)</b></summary>
+If you are running server 1.20.4-, shortcut interactions, GUI commands are not usable.
+<br>
+Instead, perform command directly in chat.
+<br>
+<br>
+When <b>BungeeCord Mode</b> is enabled:
+<br>
+-  Doll <i>auto join</i> requires at least 1 player in server, and Doll will start joining afterwards in 5 seconds when the first real Player has joined.
+<br>
+<br>
+When <b>BungeeCord Mode</b> is disabled:
+<br>
+-  Doll will connect to the local address automatically. 
+</details>
 
-#### This has been unsupported since v2.0
+<details>
+  <summary><b>Velocity connection</b></summary>
+Doll can join directly without any setup.
+</details>
 
-If you are running server 1.20.4- with BungeeCord, shortcut / GUI commands are not usable. (You can perform command directly in chat)
-
-Doll will connect to the local address automatically when BungeeCord mode is off.
-
-When BungeeCord mode is on, Doll auto join feature requires at least 1 player in server.
-
-When the first player joined, doll will start joining 1 by 1 after 5 seconds.
-
-***
-
-For Velocity connections. Doll can join directly without any setup
-
-For Proxy-Protocol connections, after switching to Netty connection, might works (not tested)
-
-Welcome to report any issues (performance, bugs, suggestions, feedback, compatibility tests)
-
+<details>
+  <summary><b>Proxy-Protocol connection</b></summary>
+Not Tested.
+</details>
 
 ***
 
@@ -35,4 +41,4 @@ Welcome to report any issues (performance, bugs, suggestions, feedback, compatib
 The issues stated here are not likely to be fixed due to complicated behaviour
 
 - Doll cannot be push by piston with Slime block correctly
-- Doll causes Crash in Folia servers when Map is tracking Regions containing Doll (Temporary solution is provided above)
+- Doll causes Crash in Folia servers when Map is tracking Regions containing Doll
