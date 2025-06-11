@@ -6,7 +6,7 @@
 
 
 ***
-### Proxy Connections
+## Proxy Connections
 
 <details>
   <summary><b>BungeeCord connection (unsupported since v2.0)</b></summary>
